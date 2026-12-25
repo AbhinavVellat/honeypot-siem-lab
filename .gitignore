@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+# Secrets -- API keys (AbuseIPDB, Discord webhook, etc.)
+# Commit .env.example with dummy values instead.
+# ---------------------------------------------------------------
+.env
+*.env
+!.env.example
+
+# ---------------------------------------------------------------
+# Honeypot output -- real attacker data (IPs, passwords, commands).
+# Publish sanitized findings in docs/, never the raw captures.
+# ---------------------------------------------------------------
+logs/
+*.log
+*.jsonl
+# Files attackers try to fetch -- can be live malware
+downloads/
+
+# Honeypot SSH host key -- regenerated per server, never shared
+*.key
+host_key*
+
+# ---------------------------------------------------------------
+# SIEM storage
+# ---------------------------------------------------------------
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# GeoIP databases -- MaxMind's license forbids redistributing them
+*.mmdb
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,4 @@
+# Honeypot
+paramiko>=3.5        # SSH protocol + encryption, so the fake SSH service can talk to real clients
+
+# SIEM -- added as each phase is built (collector, enrichment, dashboard)
